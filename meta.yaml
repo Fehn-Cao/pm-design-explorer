@@ -1,0 +1,10 @@
+tags:
+  - productivity
+  - pm
+status: stable
+owner: fehn
+license: Apache-2.0
+compatibility: opencode
+metadata:
+  category: product-management
+  version: 2.0.0
